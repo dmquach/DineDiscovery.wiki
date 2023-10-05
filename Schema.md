@@ -3,12 +3,12 @@
 ## Users
 column name | data type | details
 -- | -- | --
-id | bigint | not null, primary key
-email | string | not null, indexed, unique
-password_digest | string | not null
-session_token | string | not null, indexed, unique
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | bigint | not null, primary key
+`email` | string | not null, indexed, unique
+`password_digest` | string | not null
+`session_token` | string | not null, indexed, unique
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 * index on username, unique: true
 * index on email, unique: true
@@ -19,11 +19,11 @@ updated_at | datetime | not null
 ## Reviews
 column name | data type | details
 -- | -- | --
-id | bigint | not null, primary key
-body | string | not null
-author_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | bigint | not null, primary key
+`body` | string | not null
+`author_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 * business_id references business
 * user_id references user
@@ -34,16 +34,16 @@ updated_at | datetime | not null
 ## Business
 column name | data type | details
 -- | -- | --
-id | bigint | not null, primary key
-name | string | not null
-city | string | not null
-state | string | not null
-zip_code | string | not null
-phone_number | string | not null
-price_range | float | not null
-category | string | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | bigint | not null, primary key
+`name` | string | not null
+`city` | string | not null
+`state` | string | not null
+`zip_code` | string | not null
+`phone_number` | string | not null
+`price_range` | float | not null
+`category` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 * has_many reviews
 * has_many reviewers through reviews source: user
