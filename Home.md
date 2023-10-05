@@ -1,4 +1,4 @@
-Welcome to the yelp-fullstack wiki!
+Welcome to the yelp-fullstack wiki! This is a yelp clone application to find and review different businsses and list your business for others to find!
 
 # Yelp-fullstack Design Docs
 
