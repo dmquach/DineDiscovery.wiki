@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-
+## Users
 column name | data type | details
 -- | -- | --
 id | bigint | not null, primary key
