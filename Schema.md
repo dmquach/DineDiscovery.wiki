@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## Users
+## `Users`
 column name | data type | details
 -- | -- | --
 `id` | bigint | not null, primary key
@@ -10,13 +10,28 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* has_many reviews
-* has_many reviews_businesses through reviews source:business
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many reviews`
 
-## Reviews
+## `Business`
+column name | data type | details
+-- | -- | --
+`id` | bigint | not null, primary key
+`name` | string | not null
+`city` | string | not null
+`state` | string | not null
+`zip` | string | not null
+`price_estimate` | float | not null
+`category` | string | not null
+`phone` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* `has_many reviews`
+
+## `Reviews`
 column name | data type | details
 -- | -- | --
 `id` | bigint | not null, primary key
@@ -25,26 +40,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* business_id references business
-* user_id references user
-* index on [business_id, user_id], unique: true
-* belongs_to user
-* belongs_to business
-
-## Business
-column name | data type | details
--- | -- | --
-`id` | bigint | not null, primary key
-`name` | string | not null
-`city` | string | not null
-`state` | string | not null
-`zip_code` | string | not null
-`phone_number` | string | not null
-`price_range` | float | not null
-`category` | string | not null
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-
-* has_many reviews
-* has_many reviewers through reviews source: user
-
+* `business_id` references `business`
+* `user_id` references `user`
+* index on `[business_id, user_id], unique: true`
+* `belongs_to user`
+* `belongs_to business`
