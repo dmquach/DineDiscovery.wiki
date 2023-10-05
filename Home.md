@@ -4,7 +4,7 @@ Welcome to the yelp-fullstack wiki!
 
 [Live Link Placeholder](https://github.com/dmquach/yelp-fullstack/wiki/Home)
 
-+ [MVP List](mvp-list)
++ [Features](features)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
