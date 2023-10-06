@@ -8,5 +8,3 @@ Welcome to the yelp-fullstack wiki! This is a yelp clone application to find and
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
