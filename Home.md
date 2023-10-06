@@ -6,6 +6,6 @@ Welcome to the yelp-fullstack wiki! This is a yelp clone application to find and
 
 + [Features](Features)
 + [Schema](Schema)
-+ [Frontend Routes](frontend Routes)
-+ [Backend Routes](backend Routes)
++ [Frontend Routes](Frontend)
++ [Backend Routes](Backend)
 + [Sample State](Sample-State)
