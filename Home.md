@@ -4,8 +4,8 @@ Welcome to the yelp-fullstack wiki! This is a yelp clone application to find and
 
 [Live Link Placeholder](https://github.com/dmquach/yelp-fullstack/wiki/Home)
 
-+ [Features](features)
-+ [Schema](schema)
-+ [Frontend Routes](routes)
-+ [Backend Routes](routes)
-+ [Sample State](sample-state)
++ [Features](Features)
++ [Schema](Schema)
++ [Frontend Routes](Frontend Routes)
++ [Backend Routes](Backend Routes)
++ [Sample State](Sample-State)
