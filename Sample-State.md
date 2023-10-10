@@ -31,9 +31,9 @@
         city: "San Francisco",
         state: "CA",
         zip: "95111",
-        price_range: "20-30",
+        priceRange: "20-30",
         category: "Pizza",
-        phone_number: "111-222-3333",
+        phoneNumber: "111-222-3333",
         reviews: ["1", "3"]
       },
       2: {
@@ -41,13 +41,13 @@
         name: "Cookie Cakes",
         city: "San Francisco",
         state: "CA",
-        zip_code: "12345",
-        phone_number: "408-228-7080",
-        price_range: "60-100",
+        zipCode: "12345",
+        phoneNumber: "408-228-7080",
+        priceRange: "60-100",
         category: "Dessert",
         reviews: ["2", "4"],
         reviewers: ["1", "2"],
-        review_rating: 2.5
+        reviewRating: 2.5
       }
     },
     reviews: {
@@ -55,29 +55,29 @@
         id: 1,
         body: "AMAZING PIZZA",
         rating: "5",
-        business_id: "1",
-        user_id: "1"
+        businessId: "1",
+        userId: "1"
       },
       2: {
         id: 2,
         body: "Great food for the price",
         rating: "4",
-        business_id: "2",
-        user_id: "1"
+        businessId: "2",
+        userId: "1"
       },
       3: {
         id: 3,
         body: "It was okay",
         rating: "3",
-        business_id: "1",
-        user_id: "2"
+        businessId: "1",
+        userId: "2"
       },
       4: {
         id: 4,
         body: "Yuck",
         rating: "1",
-        business_id: "2",
-        user_id: "2"
+        businessId: "2",
+        userId: "2"
       }
     }
   },
