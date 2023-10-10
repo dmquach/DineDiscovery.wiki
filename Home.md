@@ -7,5 +7,5 @@ Welcome to the yelp-fullstack wiki! This is a yelp clone application to find and
 + [Features](Features)
 + [Schema](Schema)
 + [Frontend Routes](https://github.com/dmquach/yelp-fullstack/wiki/Frontend-Routes)
-+ [Backend Routes](Backend)
++ [Backend Routes](https://github.com/dmquach/yelp-fullstack/wiki/Backend-Routes)
 + [Sample State](Sample-State)
