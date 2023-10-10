@@ -1,6 +1,6 @@
 # Feature 1: Live Hosting (1 Day)
 
-# Feature 2: User Authentication
+# Feature 2: User Authentication (2 days)
 * Enables users to sign up, sign in, and log out.
 * Log in to enable features which will otherwise bring you to a sign in page. 
 * Demo Login button
