@@ -8,4 +8,4 @@ Welcome to the yelp-fullstack wiki! This is a yelp clone application to find and
 + [Schema](https://github.com/dmquach/yelp-fullstack/wiki/Schema)
 + [Frontend Routes](https://github.com/dmquach/yelp-fullstack/wiki/Frontend-Routes)
 + [Backend Routes](https://github.com/dmquach/yelp-fullstack/wiki/Backend-Routes)
-+ [Sample State](Sample-State)
++ [Sample State](https://github.com/dmquach/yelp-fullstack/wiki/Sample-State)
