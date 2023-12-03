@@ -7,6 +7,7 @@ Backend Routes
 ## `users`
 * `GET /api/users/:id` - show user profile page
 * `POST /api/users` - create user
+* `PATCH /api/users/:id` - update user profile
 
 ## `session`
 * `GET /api/session` - restore session
